@@ -1,0 +1,2 @@
+esto es una prueba del uso del Git y GitHub
+para poder llevar un seguimiento del trabajo de las modifiaciones
